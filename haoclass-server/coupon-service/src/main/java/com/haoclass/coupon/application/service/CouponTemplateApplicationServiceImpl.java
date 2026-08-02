@@ -2,6 +2,7 @@ package com.haoclass.coupon.application.service;
 
 import cn.hutool.core.util.IdUtil;
 import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.haoclass.common.context.UserContextHolder;
 import com.haoclass.common.exception.BusinessException;
 import com.haoclass.common.result.PageResult;
 import com.haoclass.coupon.application.CouponTemplateApplicationService;
@@ -20,7 +21,6 @@ import com.haoclass.coupon.interfaces.vo.admin.request.AdminCouponTemplateUpdate
 import com.haoclass.coupon.interfaces.vo.admin.response.AdminCouponTemplateBasicVo;
 import com.haoclass.coupon.interfaces.vo.admin.response.AdminCouponTemplateDetailVo;
 import com.haoclass.coupon.interfaces.vo.client.response.ClientCouponTemplateBasicVo;
-import com.haoclass.security.context.UserContextHolder;
 import lombok.RequiredArgsConstructor;
 import org.redisson.api.RLock;
 import org.redisson.api.RedissonClient;

@@ -1,5 +1,6 @@
 package com.haoclass.coupon.application.service.inner.impl;
 
+import com.haoclass.common.context.UserContextHolder;
 import com.haoclass.common.exception.BusinessException;
 import com.haoclass.coupon.api.dto.request.ChosenCouponReqVo;
 import com.haoclass.coupon.api.dto.response.AvailableCouponResponse;
@@ -7,13 +8,11 @@ import com.haoclass.coupon.application.converter.inner.InnerUserCouponConverter;
 import com.haoclass.coupon.application.service.inner.InnerUserCouponApplicationService;
 import com.haoclass.coupon.domain.service.UserCouponService;
 import com.haoclass.coupon.infrastructure.persistence.po.UserCoupon;
-import com.haoclass.security.context.UserContextHolder;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 import java.time.LocalDateTime;
-import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
 

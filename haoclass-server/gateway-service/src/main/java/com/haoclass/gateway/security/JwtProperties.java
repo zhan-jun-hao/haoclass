@@ -13,7 +13,7 @@ import org.springframework.stereotype.Component;
 public class JwtProperties {
 
     /**
-     * 密钥
+     * 密钥（需与 auth-service 的 JwtUtil.SECRET 一致）
      */
     private String secret = "haoclass-jwt-secret-key-must-be-at-least-32-bytes";
 

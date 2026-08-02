@@ -7,13 +7,13 @@ import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.core.toolkit.Wrappers;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.haoclass.common.context.UserContextHolder;
 import com.haoclass.common.exception.BusinessException;
 import com.haoclass.coupon.domain.model.query.CouponTemplateQuery;
 import com.haoclass.coupon.domain.service.CouponTemplateService;
 import com.haoclass.coupon.infrastructure.common.enums.CouponTemplateStatusEnum;
 import com.haoclass.coupon.infrastructure.persistence.mapper.CouponTemplateMapper;
 import com.haoclass.coupon.infrastructure.persistence.po.CouponTemplate;
-import com.haoclass.security.context.UserContextHolder;
 import org.springframework.stereotype.Service;
 import org.springframework.util.StringUtils;
 
